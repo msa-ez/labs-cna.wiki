@@ -4,6 +4,7 @@
 
 ![msaez-logo](https://user-images.githubusercontent.com/487999/91138051-d267ae00-e6e9-11ea-918a-bd0390412d4b.png)
 
+## Minio 파일 다운로드
 Minio에 접속해서 http://35.200.116.236:9000/minio/labs/YHtest/ 
 
 YHtest폴더를 다운로드 받습니다.
