@@ -91,8 +91,9 @@ checkPoints 에는 앞서 작성했던 test.sh 파일을 불러오기 위해 "te
 
 ## Minio 반영
 수정된 파일을 반영하기 위해 저장한 후에 저장된 경로로 디렉토리 이동 후 아래와 같이 리눅스 명령어를 타이핑 합니다.
-'''
+
+```
 mc cp --recursive . minio/labs/YHtest
-'''
+```
 
 
