@@ -5,7 +5,7 @@
 
 ## 강사 매뉴얼
 
-### 강의 준비하기[강의 준비하기](- [강사 매뉴얼](https://github.com/msa-ez/labs-cna/wiki/%EA%B0%95%EC%82%AC-%EB%A7%A4%EB%89%B4%EC%96%BC))
+### [강의 준비하기](https://github.com/msa-ez/labs-cna/wiki/%EA%B0%95%EC%9D%98-%EC%A4%80%EB%B9%84%ED%95%98%EA%B8%B0)
 
 ### &nbsp;&nbsp;&nbsp;&nbsp;강사는 클래스를 진행하기 전에 다음의 준비과정을 진행할 수 있다:
 
@@ -17,7 +17,7 @@
   - 강의 컨텐츠 제작 방법
 ***
 
-### 강의 진행하기
+### [강의 진행하기](https://github.com/msa-ez/labs-cna/wiki/%EA%B0%95%EC%9D%98-%EC%A7%84%ED%96%89%ED%95%98%EA%B8%B0)
 
 ### &nbsp;&nbsp;&nbsp;&nbsp;강사는 클래스 진행중 다음의 기능들을 사용할 수 있다:
 
@@ -29,14 +29,14 @@
 
 ***
 
-### 강의 평가 및 결과정리
+###[강의 평가 및 결과정리](https://github.com/msa-ez/labs-cna/wiki/%EA%B0%95%EC%9D%98-%ED%8F%89%EA%B0%80-%EB%B0%8F-%EA%B2%B0%EA%B3%BC-%EC%A0%95%EB%A6%AC)
 
 ### &nbsp;&nbsp;&nbsp;&nbsp;강사는 강의가 끝난 뒤 다음과 같이 평가 및 결과정리를 할 수 있다:
 1. 
 
 ***
 
-### 교육생 편의기능
+###[교육생 편의기능](https://github.com/msa-ez/labs-cna/wiki/%EA%B5%90%EC%9C%A1%EC%83%9D-%ED%8E%B8%EC%9D%98-%EA%B8%B0%EB%8A%A5)
 
 ### &nbsp;&nbsp;&nbsp;&nbsp;교육생 편의 기능에는 다음과 같은 기능이 있다:
   - 판넬 크기조정
