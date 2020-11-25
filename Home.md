@@ -4,7 +4,7 @@
 
 ## 강사 매뉴얼
 
-### 강의 준비하기
+### 강의 준비하기[강의 준비하기](- [강사 매뉴얼](https://github.com/msa-ez/labs-cna/wiki/%EA%B0%95%EC%82%AC-%EB%A7%A4%EB%89%B4%EC%96%BC))
 
 ### &nbsp;&nbsp;&nbsp;&nbsp;강사는 클래스를 진행하기 전에 다음의 준비과정을 진행할 수 있다:
 <br>
