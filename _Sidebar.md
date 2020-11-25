@@ -1,5 +1,5 @@
-- [Home](https://github.com/msa-ez/labs-cna/wiki/%EA%B0%95%EC%82%AC-%EB%A7%A4%EB%89%B4%EC%96%BC)
-- [강사 매뉴얼](https://github.com/msa-ez/labs-cna/wiki/%EA%B0%95%EC%82%AC-%EB%A7%A4%EB%89%B4%EC%96%BC)
+- [Home](https://github.com/msa-ez/labs-cna/wiki)
+- [강사 매뉴얼](https://github.com/msa-ez/labs-cna/wiki)
   - [강의 준비하기](https://github.com/msa-ez/labs-cna/wiki/%EA%B0%95%EC%9D%98-%EC%A4%80%EB%B9%84%ED%95%98%EA%B8%B0)
   - [강의 진행하기](https://github.com/msa-ez/labs-cna/wiki/%EA%B0%95%EC%9D%98-%EC%A7%84%ED%96%89%ED%95%98%EA%B8%B0)
   - [강의 평가 및 결과 정리](https://github.com/msa-ez/labs-cna/wiki/%EA%B0%95%EC%9D%98-%ED%8F%89%EA%B0%80-%EB%B0%8F-%EA%B2%B0%EA%B3%BC-%EC%A0%95%EB%A6%AC)
