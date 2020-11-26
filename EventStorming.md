@@ -1,4 +1,4 @@
-### EventStorming 랩실에 입장시 보여지는 화면
+### EventStorming 랩실 입장시 보여지는 화면
 
 <img width="456" alt="코드버튼" src="https://user-images.githubusercontent.com/65217813/100171286-172dfb80-2f0a-11eb-9e07-e62635d73516.png">
 <br>
